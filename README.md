@@ -61,7 +61,7 @@ The dataset contains information related to:
 * Hotel rooms tend to have slightly higher pricing ranges.
 * Service fee distribution is relatively similar across room types.
 * Verified and unconfirmed hosts are present in nearly equal numbers.
-* Increasing host verification may improve customer trust and platform credibility.
+* Host verification is a potential trust-related factor; customer trust is not directly measured.
 
 ---
 
@@ -107,7 +107,7 @@ Airbnb-EDA-SemiGuided/
 
 # Conclusion
 
-This project helped in understanding the complete EDA workflow including:
+This semi-guided practice project helped in understanding the complete EDA workflow including:
 
 * Data cleaning
 * Visualization
@@ -115,3 +115,9 @@ This project helped in understanding the complete EDA workflow including:
 * Analyst-style thinking
 
 It also strengthened practical skills in Pandas and data analysis workflow.
+
+---
+
+## Validation and limitations
+
+Document dataset snapshot, cleaning counts and price outlier rules. Listing prices do not establish realized revenue or occupancy.
